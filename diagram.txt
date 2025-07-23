@@ -1,0 +1,40 @@
+app/
+│
+├── api/                    # مسیرهای API (ورودی‌ها)
+│   ├── v1/
+│   │   ├── endpoints/
+│   │   │   ├── user.py
+│   │   │   ├── auth.py
+│   │   └── router.py       # تجمیع مسیرها
+│
+├── core/                   # تنظیمات و پیکربندی
+│   ├── config.py           # تنظیمات پروژه
+│   ├── security.py         # توکن‌ها، رمزنگاری و ...
+│
+├── models/                 # مدل‌های ORM (SQLAlchemy)
+│   ├── user.py
+│   ├── base.py             # Base class برای مدل‌ها
+│
+├── schemas/                # اسکیمای Pydantic برای ورودی/خروجی
+│   ├── user.py
+│   ├── auth.py
+│
+├── services/               # منطق تجاری (Business logic)
+│   ├── user_service.py
+│
+├── crud/                   # عملیات پایگاه داده (Create, Read, ...)
+│   ├── user.py
+│
+├── db/                     # مدیریت اتصال به دیتابیس
+│   ├── session.py
+│   ├── base_class.py
+│   ├── init_db.py
+│
+├── main.py                 # نقطه شروع اپلیکیشن
+│
+tests/                      # تست‌ها
+│   ├── test_user.py
+│   └── conftest.py         # تنظیمات pytest
+│
+.env                        # متغیرهای محیطی
+alembic/                    # برای مهاجرت‌های دیتابیس (در صورت استفاده از Alembic)
