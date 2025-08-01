@@ -1,0 +1,9 @@
+2025-07-23 19:44:00,669 - log - ERROR - An error occurred: Class 'builtins.NoneType' is not mapped
+2025-07-24 12:32:02,255 - log - ERROR - An error occurred: 'coroutine' object has no attribute 'id'
+2025-07-24 12:33:00,589 - log - ERROR - An error occurred: 'coroutine' object has no attribute 'id'
+2025-07-24 12:33:44,654 - log - ERROR - An error occurred: 'coroutine' object has no attribute 'id'
+2025-07-24 12:33:52,560 - log - ERROR - An error occurred: 'coroutine' object has no attribute 'id'
+2025-07-24 13:53:13,066 - log - ERROR - An error occurred: 'coroutine' object has no attribute 'id'
+2025-08-01 09:32:55,177 - log - ERROR - An error occurred: Class 'builtins.NoneType' is not mapped
+2025-08-01 09:34:18,512 - log - ERROR - An error occurred: module 'starlette.status' has no attribute 'HTTP_204_OK'
+2025-08-01 09:35:25,985 - log - ERROR - An error occurred: module 'starlette.status' has no attribute 'HTTP_204_OK'

@@ -8,4 +8,15 @@ psycopg2-binary
 python-jose[cryptography]
 # Password
 passlib
+# Pydantic
+pydantic[email]
 
+# Multipart
+python-multipart
+
+
+#API DOCS
+scalar-fastapi
+
+#Migrations
+alembic
