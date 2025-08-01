@@ -4,7 +4,7 @@ from database import engine, Base
 import models   
 from routers import auth
 from scalar_fastapi import get_scalar_api_reference
-
+from routers import shipments
 
 app=FastAPI()
 
@@ -25,3 +25,4 @@ Base.metadata.create_all(bind=engine)
 
 app.include_router(post.router)
 app.include_router(auth.router)
+app.include_router(shipments.router)
